@@ -2,6 +2,14 @@
 Changelog for package fadecandy_driver
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.0.3 (2026-12-22)
+------------------
+* Merge pull request `#5 <https://github.com/eurogroep/fadecandy_ros/issues/5>`_ from eurogroep/lyrical
+  fix: Remove ament_target_dependencies
+* fix build
+* remove ament_target_dependencies
+* Contributors: Rick Huisman, rick
+
 1.0.2 (2023-10-02)
 ------------------
 * fix(drivers): missing build depend on pkg-config
